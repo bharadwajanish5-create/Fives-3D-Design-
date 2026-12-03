@@ -221,7 +221,7 @@ export const nav: NavItem[] = [
     { label: 'Awards & Certifications', href: 'https://fivesdigital.com/awards/' }, { label: 'Value Proposition', href: 'https://fivesdigital.com/value-proposition/' },
     { label: 'Infrastructure', href: 'https://fivesdigital.com/infrastructure/' } ] },
   { label: 'CX', href: '#services', children: [
-    { label: 'Customer Engagement', href: 'https://fivesdigital.com/cx/offerings/customer-engagement/' }, { label: 'Revenue Cycle Management', href: 'https://fivesdigital.com/cx/offerings/revenue-cycle-management/' },
+    { label: 'Customer Engagement', href: 'customer-engagement.html' }, { label: 'Revenue Cycle Management', href: 'https://fivesdigital.com/cx/offerings/revenue-cycle-management/' },
     { label: 'BPM Services', href: 'https://fivesdigital.com/cx/offerings/bpm-services/' }, { label: 'Enterprise Technology', href: 'https://fivesdigital.com/cx/offerings/enterprise-technology/' },
     { label: 'Case Studies', href: 'https://fivesdigital.com/case-study/' } ] },
   { label: 'AI in CX', href: 'ai-in-cx.html', children: [
